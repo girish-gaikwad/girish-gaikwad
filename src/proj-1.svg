@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 580 248" width="580" height="248" role="img" aria-label="Metric (EqRev): Regional quick-commerce analytics &amp; 10,000+ SKU daily GCP pipeline.">
+<style>
+/*FONTS*/
+.sr{font-family:'IS',Georgia,'Times New Roman',serif;font-style:italic}
+.s{font-family:'P',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#1d1d23"/></pattern></defs><rect width="580" height="248" rx="22" fill="#0a0a0a"/><rect width="580" height="248" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="579" height="247" rx="21.5" fill="none" stroke="#26262a"/>
+<g class="up" style="animation-delay:0.08s">
+<rect x="42" y="34" width="6" height="6" fill="#3080ff"/>
+<text x="56" y="42" class="m" font-size="12" font-weight="600" fill="#57b9ff" letter-spacing=".8">ENTERPRISE INTELLIGENCE · ETL</text>
+<g transform="translate(514,24) scale(0.95)"><path d="M7 17L17 7M7 7h10v10" fill="none" stroke="#a1a1aa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+<text x="42" y="98" class="sr" font-size="40" fill="#fafafa">Metric (EqRev)</text>
+<text x="42" y="132" class="s" font-size="15" fill="#a1a1aa">Regional quick-commerce analytics &amp;</text>
+<text x="42" y="155" class="s" font-size="15" fill="#a1a1aa">10,000+ SKU daily GCP pipeline.</text>
+<rect x="42.0" y="186" width="60" height="28" rx="8" fill="#141417" stroke="#26262a"/><text x="53.0" y="204.5" class="m" font-size="12.5" fill="#d4d4d8">React</text><rect x="109.5" y="186" width="74" height="28" rx="8" fill="#141417" stroke="#26262a"/><text x="120.5" y="204.5" class="m" font-size="12.5" fill="#d4d4d8">Node.js</text><rect x="192.0" y="186" width="82" height="28" rx="8" fill="#141417" stroke="#26262a"/><text x="203.0" y="204.5" class="m" font-size="12.5" fill="#d4d4d8">BigQuery</text>
+<text x="538" y="204.5" class="m" font-size="12" fill="#71717a" text-anchor="end">eqrev.com</text>
+</g></svg>

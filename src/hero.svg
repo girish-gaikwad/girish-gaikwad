@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 308" width="1200" height="308" role="img" aria-label="Girish Gaikwad. Full Stack Developer and Product Engineer. Architecting web applications and integrating AI models into production.">
+<style>
+/*FONTS*/
+.sr{font-family:'IS',Georgia,'Times New Roman',serif;font-style:italic}
+.s{font-family:'P',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+.st{transform-box:fill-box;transform-origin:center;animation:st .6s cubic-bezier(.34,1.56,.64,1) .65s both}@keyframes st{from{opacity:0;transform:rotate(-10deg) scale(.7)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><pattern id="g" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.15" fill="#1d1d23"/></pattern></defs><rect width="1200" height="308" rx="22" fill="#0a0a0a"/><rect width="1200" height="308" rx="22" fill="url(#g)"/><rect x=".5" y=".5" width="1199" height="307" rx="21.5" fill="none" stroke="#26262a"/>
+<g class="up" transform="translate(48,54) scale(1.84375)"><rect width="64" height="64" rx="16" fill="#111111"/>
+<rect x="1" y="1" width="62" height="62" rx="15" fill="none" stroke="#2a2a2a" stroke-width="2"/>
+<path d="M42.5 24.5C40.2 20.8 36.4 18.8 31.8 18.8C24.2 18.8 19 24.4 19 32C19 39.7 24.2 45.2 32.1 45.2C38.4 45.2 43.2 41.3 44.1 35.1H32.5V30.4H48.8C49 31.4 49.1 32.5 49.1 33.6C49.1 43.4 42.1 50 32.1 50C21.3 50 13.8 42.4 13.8 32C13.8 21.6 21.4 14 31.9 14C38.4 14 43.8 16.9 46.8 21.8L42.5 24.5Z" fill="#fafafa"/></g>
+<text x="200" y="108" class="sr up" font-size="64" fill="#fafafa" style="animation-delay:.08s">Girish Gaikwad</text>
+<g class="up" transform="translate(578,74) scale(1.05)" style="animation-delay:.14s"><path d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.998-3.818-3.998-.47 0-.92.084-1.336.25C14.818 2.415 13.51 1.5 12 1.5s-2.816.917-3.437 2.25c-.415-.165-.866-.25-1.336-.25-2.11 0-3.818 1.79-3.818 4 0 .495.083.965.238 1.4-1.272.65-2.147 2.02-2.147 3.6 0 1.457.748 2.795 1.867 3.48-.05.19-.083.39-.083.595 0 2.21 1.71 3.998 3.818 3.998.47 0 .92-.084 1.336-.25.62 1.333 1.926 2.25 3.437 2.25s2.817-.917 3.437-2.25c.415.165.866.25 1.336.25 2.11 0 3.818-1.79 3.818-4 0-.205-.034-.405-.084-.595 1.12-.685 1.868-2.023 1.868-3.48zm-11.454 4.34-3.32-3.32 1.415-1.415 1.905 1.905 4.775-4.775 1.415 1.415-6.19 6.19z" fill="#1D9BF0"/></g>
+<text x="200" y="161" class="s up" font-size="21" fill="#a1a1aa" style="animation-delay:.2s">I'm a</text>
+<g class="up" style="animation-delay:.22s">
+<rect x="262" y="135" width="232" height="38" fill="#155dfc" fill-opacity="0.12" stroke="#155dfc" stroke-width="1.5"/>
+<rect x="259" y="132" width="6" height="6" fill="#3080ff"/>
+<rect x="491" y="132" width="6" height="6" fill="#3080ff"/>
+<rect x="259" y="170" width="6" height="6" fill="#3080ff"/>
+<rect x="491" y="170" width="6" height="6" fill="#3080ff"/>
+<text x="378.0" y="161" class="s" font-size="20" font-weight="600" fill="#fafafa" text-anchor="middle">Full Stack Developer</text>
+</g>
+<text x="506" y="161" class="s up" font-size="21" fill="#d4d4d8" style="animation-delay:.26s">&amp; Product Engineer</text>
+<text x="200" y="206" class="s up" font-size="17" fill="#a1a1aa" style="animation-delay:.34s">Architecting scalable web apps and integrating AI models into production.</text>
+<g class="up" style="animation-delay:0.42s"><rect x="200.0" y="232" width="224" height="34" rx="17" fill="#141417" stroke="#26262a"/><circle cx="216.0" cy="249" r="4" fill="#00c758"/><text x="230.0" y="253.5" class="m" font-size="13" fill="#fafafa">Available for freelance</text></g><g class="up" style="animation-delay:0.49s"><rect x="434.4" y="232" width="155" height="34" rx="17" fill="#141417" stroke="#155dfc"/><text x="449.4" y="253.5" class="m" font-size="13" fill="#d4d4d8">AI &amp; RAG Systems</text></g><g class="up" style="animation-delay:0.56s"><rect x="599.2" y="232" width="116" height="34" rx="17" fill="#141417" stroke="#26262a"/><text x="614.2" y="253.5" class="m" font-size="13" fill="#d4d4d8">Cloud &amp; ETL</text></g><g class="up" style="animation-delay:0.63s"><rect x="725.0" y="232" width="155" height="34" rx="17" fill="#141417" stroke="#26262a"/><text x="740.0" y="253.5" class="m" font-size="13" fill="#d4d4d8">Pop!_OS · Docker</text></g>
+<g class="st"><g transform="rotate(-2 1038 66)">
+<rect x="920" y="44" width="236" height="44" rx="11" fill="#155dfc" stroke="#3080ff"/>
+<text x="1028" y="72" class="m" font-size="14.5" font-weight="600" fill="#fafafa" text-anchor="middle">girish-gaikwad.tech</text>
+<g transform="translate(1124,57) scale(0.75)"><path d="M7 17L17 7M7 7h10v10" fill="none" stroke="#fafafa" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></g>
+</g></g>
+</svg>

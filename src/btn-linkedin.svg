@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 46" width="118" height="46" role="img" aria-label="LinkedIn">
+<style>
+/*FONTS*/
+.sr{font-family:'IS',Georgia,'Times New Roman',serif;font-style:italic}
+.s{font-family:'P',-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
+.m{font-family:'GM',ui-monospace,SFMono-Regular,Menlo,monospace}
+.up{animation:up .7s cubic-bezier(.2,.8,.2,1) both}
+@keyframes up{from{opacity:0;transform:translateY(12px)}}
+
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<rect x="1" y="1" width="116" height="44" rx="12" fill="#141417" stroke="#26262a"/><text x="21" y="28.5" class="m" font-size="16" font-weight="600" fill="#fafafa">LinkedIn</text></svg>
